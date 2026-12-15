@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Test / cache / scratch
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pytest_tmp/
+.uitest/
+.test_tmp/
+.test2/
+.tmp_probe/
+.piptmp/
+pytest-cache-files-*/
+.shots/
+.pdf-workbench-cache/
+.pip-cache/
+
+# Local-only vendored dependencies (installed via requirements.txt normally)
+vendor/
+
+# Demo files and design archive (generated / internal)
+.demo/
+.archive/
+
+# Build tools and outputs
+.tools/
+.build/
+build/
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
